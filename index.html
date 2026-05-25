@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Typing Master</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>⌨ Typing Master</h1>
+
+  <div class="top-bar">
+    <div class="card">
+      <h3>Time</h3>
+      <p id="timer">05:00</p>
+    </div>
+
+    <div class="card">
+      <h3>Speed</h3>
+      <p><span id="wpm">0</span> WPM</p>
+    </div>
+
+    <div class="card">
+      <h3>Accuracy</h3>
+      <p><span id="accuracy">100</span>%</p>
+    </div>
+
+    <div class="card">
+      <h3>Level</h3>
+      <select id="level">
+        <option value="easy">Easy</option>
+        <option value="medium">Medium</option>
+        <option value="hard">Hard</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="text-box" id="textDisplay"></div>
+
+  <textarea
+    id="inputText"
+    placeholder="Start typing here..."
+  ></textarea>
+
+  <button id="restartBtn">Restart Test</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
